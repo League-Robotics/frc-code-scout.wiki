@@ -1,10 +1,8 @@
----
-title: FRC Code Scout
-blurb: Scores FRC/FTC team code against an 8-dimension sophistication rubric and helps teams build elite robot architecture.
-order: 1
-updated: 2026-07-17
-tags: [frc, ftc, code-quality, architecture]
----
+# FRC Code Scout
+
+> Scores FRC/FTC team code against an 8-dimension sophistication rubric and helps teams build elite robot architecture.
+
+<!-- meta: {"order":1,"tags":["frc","ftc","code-quality","architecture"],"updated":"2026-07-17"} -->
 
 FRC Code Scout is an AI-agent-driven tool that does two things for FRC (and FTC)
 robot code:
